@@ -1,0 +1,114 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Smart Cafe</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
+</head>
+
+<body>
+
+    <header>
+        <h2>Smart Cafe</h2>
+
+        <button id="menuBtn">Menu ☰</button>
+
+        <nav id="mainNav">
+            <a href="#home">Home</a>
+            <a href="#menu">Our Menu</a>
+            <a href="#order">Order</a>
+        </nav>
+    </header>
+
+    <section id="home">
+        <h1>Welcome to Smart Cafe!</h1>
+
+        <p>Enjoy your favourite coffee and snacks.</p>
+
+        <button id="welcomeBtn">Say Hello</button>
+    </section>
+
+    <section id="menu">
+
+        <h2>Our Menu</h2>
+
+        <div class="menu-container">
+
+            <div class="menu-card">
+                <h3>Cappuccino</h3>
+                <p>Price: 3 JD</p>
+
+                <button class="detailsBtn"
+                        data-item="Cappuccino">
+                    View Details
+                </button>
+            </div>
+
+            <div class="menu-card">
+                <h3>Latte</h3>
+                <p>Price: 3.5 JD</p>
+
+                <button class="detailsBtn"
+                        data-item="Latte">
+                    View Details
+                </button>
+            </div>
+
+            <div class="menu-card">
+                <h3>Chocolate Cake</h3>
+                <p>Price: 2.5 JD</p>
+
+                <button class="detailsBtn"
+                        data-item="Chocolate Cake">
+                    View Details
+                </button>
+            </div>
+
+        </div>
+
+        <p id="itemInfo"></p>
+
+    </section>
+
+    <section id="order">
+
+        <h2>Place Your Order</h2>
+
+        <form id="orderForm">
+
+            <label for="customerName">Your Name:</label>
+            <input type="text" id="customerName">
+
+            <label for="item">Select Item:</label>
+
+            <select id="item">
+                <option value="">Choose an item</option>
+                <option value="3">Cappuccino - 3 JD</option>
+                <option value="3.5">Latte - 3.5 JD</option>
+                <option value="2.5">Chocolate Cake - 2.5 JD</option>
+            </select>
+
+            <label for="quantity">Quantity:</label>
+            <input type="number" id="quantity" min="1">
+
+            <button type="submit">Calculate Order</button>
+
+            <p id="result"></p>
+
+        </form>
+
+    </section>
+
+    <footer>
+        <p>Smart Cafe | Enjoy Every Moment</p>
+    </footer>
+
+</body>
+</html>
